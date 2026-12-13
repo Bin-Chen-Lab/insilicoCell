@@ -259,7 +259,7 @@ For downloading, prediction and evaluation procedures on the benchmarking datase
 
 <!-- USAGE_METRICS_START -->
 Total unique InsilicoCell installations: 76  
-Total completed predictions: 918  
+Total completed predictions: 920  
 Tracking began: 2026-08-19
 <!-- USAGE_METRICS_END -->
 
