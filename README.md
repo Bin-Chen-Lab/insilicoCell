@@ -258,8 +258,8 @@ For downloading, prediction and evaluation procedures on the benchmarking datase
 # Cumulative usage statistics
 
 <!-- USAGE_METRICS_START -->
-Total unique InsilicoCell installations: 76  
-Total completed predictions: 920  
+Total unique InsilicoCell installations: 82  
+Total completed predictions: 940  
 Tracking began: 2026-08-19
 <!-- USAGE_METRICS_END -->
 
